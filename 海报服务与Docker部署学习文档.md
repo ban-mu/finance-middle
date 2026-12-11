@@ -1,12 +1,4 @@
 # 海报服务与 Docker 部署学习文档
-
-> 本文由 `node-mid` 项目截图整理而成，原始项目为 `inst-painter / ai-creation-node`，核心能力是「业务 JSON → 海报图片 / PDF」。  
-> 同时结合 `finance-middle` 当前代码，说明哪些能力已经同步、如何对应、以及落地时的常见坑。
->
-> 截图中的目录、端口、变量名属于原项目；本文在映射到 `finance-middle` 时会明确标注差异。
-
----
-
 ## 1. 项目定位
 
 一句话：**服务端图片渲染工厂**。
@@ -32,7 +24,7 @@
 
 | 层 | 技术 | 版本 | 用途 |
 | --- | --- | --- | --- |
-| 运行时 | Node.js | 18+（截图项目为 16） | 服务端 JS 运行时 |
+| 运行时 | Node.js | 18+ | 服务端 JS 运行时 |
 | Web 框架 | Express + body-parser | 4.x | REST、JSON 解析 |
 | 模板引擎 | Nunjucks | 3.2.x | HTML 模板渲染 |
 | 截图引擎 | Puppeteer | 23.x | 无头 Chromium 截图 / PDF |
