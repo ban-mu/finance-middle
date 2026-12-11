@@ -41,6 +41,15 @@ module.exports = {
     concurrency: 8,
     timeoutMs: 120000
   },
+  // 海报渲染参数
+  poster: {
+    // 背景图下载与图片加载等待
+    imageTimeoutMs: 10000,
+    // ECharts 图表就绪等待
+    chartTimeoutMs: 10000,
+    // 业务自定义选择器等待
+    waitSelectorTimeoutMs: 10000
+  },
   // 路径
   paths: {
     root: path.resolve(__dirname, '..', '..'),
